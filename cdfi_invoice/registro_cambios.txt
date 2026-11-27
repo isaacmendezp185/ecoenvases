@@ -1,0 +1,104 @@
+v14.48
+-Limitar busqueda de los XML de pagos a un solo documento
+
+v14.47
+-Agregar valor en opción de exportación
+
+v14.46
+-Redondeo en impuestos retenidos
+
+v14.45
+-No tomar en cuenta productos con cantidad en cero.
+
+v14.44
+-Agregar estados de cancelación para Pagos
+
+v14.43
+-Permitir agregar conceptos en traslado de exportaciones
+
+v14.42
+-Corregir EquivalenciaDR en PDF
+
+v14.41
+-Corregir datos de emisor y receptor en facturas y notas de crédito.
+
+v14.40
+-Configurar campos para no copiar.
+
+v14.39
+-No copiar datos fiscales al duplicar pago, no poner decimales en equivalenciadr.
+
+v14.38
+-Cambiar a SSL.
+
+v14.37
+-Agregar mensaje de error al revisar saldo.
+
+v14.36
+-Agregar mensaje de error con conceptos sin información.
+
+v14.35
+-Solo mostrar boton "Validar y Generar REP" en pagos de clientes
+
+v14.34
+Redondeos en impuestos locales
+
+v14.33
+-Multiples predial, validar linea de factura sin producto.
+
+v14.32
+-Error cuando un producto tiene 100% de descuento
+
+v14.31
+-Corregir error en QR de pagos
+
+v14.30
+-Corrección de error en montos manuales del pago.
+
+v14.29
+-Cancelación rechazada si está vacío el estado de cancelación.
+
+v14.28
+-Se hicieron ajustes para el timbrado de pagos 2.0B
+
+v14.27
+-Cambio en el redondeo de total traslados impuestos IVA
+
+v14.26
+-Se agregó la acción de cargar XML para pagos
+
+v14.25
+-Verificar estado de CFDI de las notas de crédito.
+
+v14.24
+-Cambiar nombre de campo para evitar conflicto con factoraje.
+
+v14.23
+-Impuesto ISR Resico a 4 decimales
+
+v14.22
+-Alerta cuando no se tengan habilitado el proceso de timbrado.
+-Cambiar act window por record
+
+v14.21
+-Alerta cuando no se tengan montos de impuestos en factura.
+
+v14.20
+-Alerta con equivalencia en cero.
+-Nuevos CSDs.
+
+v14.19
+-Quitar formato de moneda en pagos relacionados.
+
+v14.18
+-Corrección en reporte de facturas de proveedor.
+
+v14.17
+-Calculo de Objetoimp automático si se deja vacío en producto.
+
+v14.16
+-Agregar nodo de parte para conceptos.
+-Seleccionar fecha para REP.
+
+v14.15
+-Colocar manualmente montos de saldo anterior, pagado, insoluto y equivalenciadr para REP.
